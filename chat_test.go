@@ -18,4 +18,10 @@ func TestIsForbiddenWord(t *testing.T) {
 		}
 	})
 
+	t.Run("C: should return false", func(t *testing.T) {
+		result := isForbiddenWord("hello")
+		if result {
+			t.Errorf("Expected false, got true")
+		}
+	})
 }
